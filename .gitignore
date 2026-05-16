@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Registry credentials (htpasswd)
+registry/auth/
+
+# Docker credentials for Watchtower (docker login)
+docker-config/
+
+# Registry persistent storage (pushed images)
+registry-data/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
